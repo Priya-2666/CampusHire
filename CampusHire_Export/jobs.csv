@@ -1,0 +1,6 @@
+﻿job_id,company_id,job_title,package,min_cgpa,allowed_backlogs,eligible_departments,deadline
+1,1,Python Developer,6.50,7.00,0,"Computer,IT",2027-02-15
+2,2,Software Engineer,8.00,7.50,0,"Computer,IT,ENTC",2027-02-20
+3,3,Java Developer,5.50,7.00,1,"Computer,IT",2027-02-25
+4,4,Data Analyst,7.00,8.00,0,"Computer,IT",2027-03-01
+5,5,Graduate Engineer Trainee,4.50,6.50,1,"Computer,IT,ENTC",2027-03-05

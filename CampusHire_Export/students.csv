@@ -1,0 +1,10 @@
+﻿student_id,name,email,department,graduation_year,cgpa,backlogs,skills
+1,Priya,,AIDS,3,9.00,0,Coding
+2,Priya Shirsat,priya@gmail.com,Computer,2027,8.50,0,"Python, SQL, Java"
+3,Atharva Patil,atharva@gmail.com,IT,2027,8.20,0,"Python, React, MySQL"
+4,Sneha Sharma,sneha@gmail.com,Computer,2027,9.00,1,"Java, C++, SQL"
+5,Rahul Verma,rahul@gmail.com,ENTC,2027,7.50,0,"Python, IoT, C"
+6,Anjali Deshmukh,anjali@gmail.com,IT,2027,9.10,0,"Python, Machine Learning, SQL"
+7,Shreya Bhagwat,shreya@gmail.com,co,3,8.80,0,Coding
+8,Priya,priyashirsat0226@gmail.com,aids,3,8.86,0,Coding
+14,Rahul Sharma,priyashirsat0226@@gmail.com,Computer Science,2027,8.50,0,"Python, MySQL, Java"
